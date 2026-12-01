@@ -204,6 +204,7 @@ jobs:
 
       - name: Prepare private authentication state
         env:
+          PRIMARY_SESSION_B64: ${{ secrets.PRIMARY_SESSION_B64 }}
           SECONDARY_TOKEN_B64: ${{ secrets.SECONDARY_TOKEN_B64 }}
           SECONDARY_CLIENT_B64: ${{ secrets.SECONDARY_CLIENT_B64 }}
         run: |
